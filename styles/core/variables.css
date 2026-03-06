@@ -1,0 +1,25 @@
+:root {
+    --color-dark: #272A33;
+    --color-light: #FFFFFF;
+    --color-attention: #EE753E;
+    --color-accent: #4FCF36;
+    --color-item-bg: #EEF3F8;
+    --color-border: #E0E6ED;
+
+    --font-main: 'Open Sans Variable', sans-serif;
+    --font-heading: 'Roboto Variable', sans-serif;
+
+    --space-xs: 10px;
+    --space-sm: 20px;
+    --space-md: 30px;
+
+    --transition: 0.1s ease;
+
+    --radius: 8px;
+
+    --title-size-dt: 36px;
+    --title-size-mb: 20px;
+    --card-title-dt: 18px;
+    --card-title-mb: 16px;
+    --card-status: 16px;
+}

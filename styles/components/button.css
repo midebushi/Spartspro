@@ -1,0 +1,28 @@
+.button {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+
+    padding-inline: calc(var(--space-md) + 8px);
+    padding-block: 12px;
+
+    border: none;
+    border-radius: var(--radius);
+
+    transition: var(--transition);
+
+    width: 100%;
+}
+
+.button:hover {
+    background-color: var(--color-attention);
+}
+
+.button:disabled {
+    opacity: 20%;
+}
+
+@media (max-width: 576px) {
+    .button {
+        padding-inline: 0;
+    }
+}
