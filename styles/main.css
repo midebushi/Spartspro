@@ -1,0 +1,22 @@
+/* core */
+@import url('core/normalize.css');
+@import url('core/typography.css');
+@import url('core/variables.css');
+
+/* layout */
+@import url('layout/header.css');
+@import url('layout/section.css');
+@import url('layout/grid.css');
+
+/* components */
+@import url('components/nav.css');
+@import url('components/burger.css');
+@import url('components/card.css');
+@import url('components/catalog.css');
+@import url('components/button.css');
+@import url('components/gallery.css');
+@import url('components/about.css');
+
+
+/* utilities */
+@import url('utilities/helpers.css');
